@@ -383,15 +383,15 @@ mkdocs-autorefs==1.4.5 \
 mkdocs-get-deps==0.2.2 \
     --hash=sha256:8ee8d5f316cdbbb2834bc1df6e69c08fe769a83e040060de26d3c19fad3599a1 \
     --hash=sha256:e7878cbeac04860b8b5e0ca31d3abad3df9411a75a32cde82f8e44b6c16ff650
-mkdocs-git-revision-date-localized-plugin==1.7.0 \
-    --hash=sha256:5ab222ea025342c797d9323c13ab1d65c80e20f7e9fcaaff156356e520879ff0 \
-    --hash=sha256:b6ac037275056dec3ab4227c51e6fde443299defebf13da852c877206f4f8625
+mkdocs-git-revision-date-localized-plugin==1.8.1 \
+    --hash=sha256:744512e2edeef32f6fa46add4eb597cb2b53635ffc5267a5d2e26fb9fcd4ad04 \
+    --hash=sha256:b0289028e2c1394fd21dae96a14649d95a8a075a7c245fcce9b97a4682983fb4
 mkdocs-macros-plugin==1.5.0 \
     --hash=sha256:12aa45ce7ecb7a445c66b9f649f3dd05e9b92e8af6bc65e4acd91d26f878c01f \
     --hash=sha256:c10fabd812bf50f9170609d0ed518e54f1f0e12c334ac29141723a83c881dd6f
-mkdocs-material==9.8.1 \
-    --hash=sha256:2115af67ee680e1398bdd0ea02e517721e4bba88b342503a93f97ea8eb3de51c \
-    --hash=sha256:cddae7d77bb98d1d347aa68ee252ab40926171a1b34ba8777c44e16de9629f00
+mkdocs-material==9.8.3 \
+    --hash=sha256:2f35b1ae91adb42ce98049e4c53fcadca7739a19d4037eb1968cc505114a1b4e \
+    --hash=sha256:cdee04fcd09364ce490137182a54dadb8e8b63785bc5c023943e5ec0101661d8
 mkdocs-material-extensions==1.3.1 \
     --hash=sha256:10c9511cea88f568257f960358a467d12b970e1f7b2c0e5fb2bb48cab1928443 \
     --hash=sha256:adff8b62700b25cb77b53358dad940f3ef973dd6db797907c49e3c2ef3ab4e31
@@ -416,9 +416,9 @@ platformdirs==4.13.0 \
 pygments==2.21.0 \
     --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9 \
     --hash=sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c
-pymdown-extensions==13.0 \
-    --hash=sha256:092524bea4fb3e62891204495de9e56b98603912df167ddd90d4f91bf2cd0414 \
-    --hash=sha256:c68f6e69b14604fb55227735bd0c4c4d3d1d9299a2d1314352190c48aa0d1040
+pymdown-extensions==14.1 \
+    --hash=sha256:631014f666999ef18724be596a808ed0e88a3b3d44c7fb160048ba031ce8dcbe \
+    --hash=sha256:b2807d66b11fe7d0f870c0e1a599146c7aeec48799506b871968fcba508ce665
 python-dateutil==2.9.0.post0 \
     --hash=sha256:37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3 \
     --hash=sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
