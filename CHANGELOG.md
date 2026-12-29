@@ -1,5 +1,11 @@
 # Changelog
 
+### [#177](https://github.com/bijux/bijux-masterclass/pull/177) — qualify course dependency locks
+
+- Update affected course npm locks and the hashed documentation toolchain.
+- Adopt accepted workflow and documentation standards while retaining the program baseline.
+- Omit fabricated Git revision dates from generated catalogue pages.
+
 ## Unreleased
 
 ### Changed
