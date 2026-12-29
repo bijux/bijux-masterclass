@@ -1,5 +1,11 @@
 INHERIT: mkdocs.shared.yml
 
+# Catalogue pages are generated from course sources and have no Git history of
+# their own. Do not present the build time as their last revision date.
+plugins:
+  - search
+  - autorefs
+
 theme:
   features:
     - navigation.tabs
