@@ -1,5 +1,9 @@
 # Changelog
 
+### [#178](https://github.com/bijux/bijux-masterclass/pull/178) — course setup uv action
+
+- Advance the course validation setup action to v10.4.2 while retaining the pinned uv version.
+
 ### [#177](https://github.com/bijux/bijux-masterclass/pull/177) — qualify course dependency locks
 
 - Update affected course npm locks and the hashed documentation toolchain.
