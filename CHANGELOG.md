@@ -1,5 +1,9 @@
 # Changelog
 
+### [#182](https://github.com/bijux/bijux-masterclass/pull/182) — allow complete documentation qualification
+
+- Align the no-write documentation qualification limit with the 60-minute publication build after the 35-minute run timed out.
+
 ### [#180](https://github.com/bijux/bijux-masterclass/pull/180) — publish course documentation through UI
 
 - Use the accepted bijux-ui/v1 renderer and generated publication caller while preserving course generation and output paths.
