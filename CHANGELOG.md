@@ -1,5 +1,10 @@
 # Changelog
 
+### [#180](https://github.com/bijux/bijux-masterclass/pull/180) — publish course documentation through UI
+
+- Use the accepted bijux-ui/v1 renderer and generated publication caller while preserving course generation and output paths.
+- Retain the historical Std documentation tree for the existing source-owned compatibility composition.
+
 ### [#178](https://github.com/bijux/bijux-masterclass/pull/178) — course setup uv action
 
 - Advance the course validation setup action to v10.4.2 while retaining the pinned uv version.
