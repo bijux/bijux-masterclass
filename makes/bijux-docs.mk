@@ -1,6 +1,9 @@
 # Shared Bijux docs shell synchronization and contract enforcement.
 
 PYTHON_BIN ?= $(shell command -v python3 2>/dev/null)
+BIJUX_UI_REF ?= $(strip $(shell cat .github/standards/bijux-ui.sha))
+BIJUX_UI_ROOT ?= $(abspath artifacts/accepted-ui/$(BIJUX_UI_REF))
+export BIJUX_UI_REF BIJUX_UI_ROOT
 BIJUX_DOCS_SOURCE_SCRIPT ?= scripts/verify_docs_source.sh
 BIJUX_DOCS_CONTRACT_GUARD ?= .bijux/shared/bijux-docs/tooling/quality/validate_bijux_docs_contract.py
 BIJUX_DOCS_ARTIFACTS_DIR ?= $(ARTIFACTS_DIR)/bijux-docs

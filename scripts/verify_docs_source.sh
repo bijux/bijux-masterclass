@@ -105,13 +105,19 @@ export BIJUX_STD_ROOT="${source_root}"
 export BIJUX_STD_REF="${source_sha}"
 source .bijux/shared/bijux-docs/tooling/scripts/docs_source_authority.sh
 verify_docs_authority "${repo_root}" "${repo_root}/.bijux/shared/bijux-docs"
+# The program baseline and legacy source remain separately admitted. UI owns
+# the active projection, materialized by the accepted policy source.
+ui_pin=.github/standards/bijux-ui.sha
+[[ -f "$ui_pin" && ! -L "$ui_pin" ]] || { echo 'ERROR: UI source pin is required' >&2; exit 1; }
+git ls-files --error-unmatch "$ui_pin" >/dev/null
+export BIJUX_UI_REF="${BIJUX_UI_REF:-$(cat "$ui_pin")}"
+export BIJUX_UI_ROOT="${BIJUX_UI_ROOT:-${repo_root}/artifacts/accepted-ui/${BIJUX_UI_REF}}"
+bash "${policy_root}/shared/bijux-checks/scripts/materialize-ui-source.sh"
 if [[ "${mode}" == sync ]]; then
-  bash .bijux/shared/bijux-docs/tooling/scripts/sync_bijux_docs.sh
+  BIJUX_UI_OFFLINE=1 bash "${BIJUX_UI_ROOT}/v1/tooling/sync_docs.sh"
+else
+  BIJUX_UI_OFFLINE=1 bash "${BIJUX_UI_ROOT}/v1/tooling/sync_docs.sh" --check
 fi
-python3 .bijux/shared/bijux-docs/tooling/scripts/project_bijux_docs.py \
-  "${repo_root}" "${repo_root}/.bijux/shared/bijux-docs" --check
-python3 .bijux/shared/bijux-docs/tooling/scripts/sync_mkdocs_hub.py \
-  "${repo_root}" "${repo_root}/.bijux/shared/bijux-docs" --check
 python3 .bijux/shared/bijux-docs/tooling/quality/validate_source_layout.py "${repo_root}"
 
 [[ -f "${pin_path}" && ! -L "${pin_path}" && "$(cat "${pin_path}")" == "${source_sha}" ]] || {
